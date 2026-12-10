@@ -7,6 +7,7 @@ import ProjectDetail from './pages/ProjectDetail';
 import Contact from './pages/Contact';
 import Explorer from './pages/Explorer';
 import Exercises from './pages/Exercises';
+import NodeJs from './pages/NodeJs';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Route path="projects/:name" element={<ProjectDetail />} />
         <Route path="explorer" element={<Explorer />} />
         <Route path="exercises" element={<Exercises />} />
+        <Route path="node" element={<NodeJs />} />
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<p>Page not found. <Link to="/">Go home</Link></p>} />
       </Route>

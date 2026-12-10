@@ -26,3 +26,4 @@ input, textarea { padding: 8px; border: 1px solid #5b6b8a; border-radius: 6px; b
 a.card { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
 select { padding: 8px; border-radius: 6px; background: #0f1728; color: inherit; font: inherit; }
 pre { overflow-x: auto; background: #0f1728; border: 1px solid #22304a; border-radius: 8px; padding: 12px; }
+td, th { border: 1px solid #22304a; padding: 6px 16px; text-align: left; } table { border-collapse: collapse; }

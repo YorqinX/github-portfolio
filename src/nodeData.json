@@ -1,0 +1,31 @@
+{
+  "nodeVersion": "v22.23.5",
+  "builtAt": "2026-12-10T20:53:29.731Z",
+  "students": [
+    {
+      "name": "김민준",
+      "average": 85,
+      "grade": "B"
+    },
+    {
+      "name": "이서연",
+      "average": 93.33,
+      "grade": "A"
+    },
+    {
+      "name": "박지훈",
+      "average": 71.67,
+      "grade": "C"
+    },
+    {
+      "name": "최수아",
+      "average": 63.67,
+      "grade": "D"
+    },
+    {
+      "name": "정도윤",
+      "average": 54,
+      "grade": "F"
+    }
+  ]
+}

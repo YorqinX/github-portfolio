@@ -47,3 +47,8 @@ test('exercise 2 survives StrictMode', async () => {
   open('/exercises');
   expect(await screen.findByText('post title')).toBeInTheDocument();
 });
+
+test('shows the Node-generated grades', () => {
+  open('/node');
+  expect(screen.getAllByRole('row')).toHaveLength(6);
+});

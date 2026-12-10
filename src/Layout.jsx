@@ -11,6 +11,7 @@ function Layout() {
           <NavLink to="/projects">Projects</NavLink>
           <NavLink to="/explorer">Explorer</NavLink>
           <NavLink to="/exercises">Exercises</NavLink>
+          <NavLink to="/node">Node.js</NavLink>
           <NavLink to="/contact">Contact</NavLink>
         </nav>
       </header>
